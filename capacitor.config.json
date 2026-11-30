@@ -2,11 +2,7 @@
   "appId": "com.otlop.dawak",
   "appName": "اطلب دواك",
   "webDir": "www",
-  "server": {
-    "url": "https://rawdamahmed571-droid.github.io/otlop-dawak/",
-    "cleartext": false,
-    "allowNavigation": ["rawdamahmed571-droid.github.io"]
-  },
+ 
   "android": {
     "allowMixedContent": false
   }
